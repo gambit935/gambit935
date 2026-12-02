@@ -1,5 +1,5 @@
 # About Me:
-I'm pretty good at half-assing Arma 3 & EFT mods and googling errors.<br>Monster girls are hot and cute n stuff. <br>
+Depraved icon of greed. 
 
 
 # Languages i've diddled:
